@@ -1,0 +1,140 @@
+/* Basic Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Centered Heading */
+  h1 {
+    text-align: center;
+    color: #333;
+    margin-top: 30px;
+  }
+  
+  /* Greeting area */
+  #greeting {
+    width: 400px;
+    margin: 10px auto 0;
+    text-align: center;
+    font-size: 15px;
+    color: #333;
+  }
+  
+  /* Form Box Styling */
+  form {
+    background-color: #ffffff;
+    width: 400px;
+    margin: 20px auto 40px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+  }
+  
+  /* Labels and Inputs */
+  label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  input[type="text"],
+  input[type="password"],
+  textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: box-shadow 0.15s ease, border-color 0.15s ease;
+  }
+  
+  /* Gender section inline layout */
+  .gender-options {
+    margin-top: 5px;
+    margin-bottom: 10px;
+  }
+  
+  .gender-options input {
+    margin-right: 5px;
+  }
+  
+  .gender-options label {
+    font-weight: normal;
+    margin-right: 10px;
+  }
+  
+  /* Focus Effect - keep CSS focus effect as baseline */
+  input:focus,
+  textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+  }
+  
+  /* Button Styling */
+  button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: transform 0.12s ease, background-color 0.2s ease;
+  }
+  
+  /* Hover style courtesy of CSS (JS will add a little extra) */
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Small Animation on form hover */
+  form:hover {
+    transform: scale(1.01);
+  }
+  
+  /* Counter and message styling */
+  .counter {
+    font-size: 12px;
+    color: #666;
+    text-align: right;
+    margin-top: 5px;
+  }
+  
+  .message {
+    margin-top: 10px;
+    min-height: 20px; /* keep layout steady */
+  }
+  
+  /* Error and success message styles */
+  .message.error {
+    color: #b02a37;
+  }
+  
+  .message.success {
+    color: #0f8a2f;
+  }
+  
+  /* subtle focus style for highlighted inputs by JS (class) */
+  .focus-highlight {
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.35);
+    border-color: #007bff;
+  }
+  
+  /* Small responsive tweak */
+  @media (max-width: 460px) {
+    form, #greeting {
+      width: 92%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+  
